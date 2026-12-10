@@ -13,7 +13,7 @@
 1. 安装 [F-Droid 版 Termux](https://f-droid.org/en/packages/com.termux/)（不要用 Play 商店版）和 [Termux-X11 应用](https://github.com/termux/termux-x11/releases)。
 2. 打开 Termux，粘贴：
    ```bash
-   termux-wake-lock; pkg upgrade -y && curl -fsSL https://raw.githubusercontent.com/mayukh4/linux-android/main/termux-linux-setup.sh | bash
+   termux-wake-lock; pkg upgrade -y && curl -fsSL https://raw.githubusercontent.com/Promes101/KGF--linux-desktop/main/termux-linux-setup.sh | bash
    ```
 3. 安装完成后运行 `bash ~/start-linux.sh`，然后打开 Termux-X11 应用。
 
@@ -100,7 +100,7 @@ pkg upgrade -y
 ### 步骤 3 — 运行脚本
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/mayukh4/linux-android/main/termux-linux-setup.sh | bash
+curl -fsSL https://raw.githubusercontent.com/Promes101/KGF--linux-desktop/main/termux-linux-setup.sh | bash
 ```
 
 脚本会询问你选择哪个桌面环境以及是否安装 Wine，其余全部自动完成。想先阅读脚本再运行，可以用 `curl -O` 下载后执行 `bash termux-linux-setup.sh`。
@@ -110,7 +110,7 @@ curl -fsSL https://raw.githubusercontent.com/mayukh4/linux-android/main/termux-l
 **无人值守安装**（不提问）：
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/mayukh4/linux-android/main/termux-linux-setup.sh | bash -s -- --de kde --no-wine -y
+curl -fsSL https://raw.githubusercontent.com/Promes101/KGF--linux-desktop/main/termux-linux-setup.sh | bash -s -- --de kde --no-wine -y
 ```
 
 `--de` 可选 `xfce`（默认）、`lxqt`、`mate`、`kde`；`--wine` / `--no-wine`；`-y` 表示全部使用默认值；`--help` 查看全部选项。
@@ -313,7 +313,7 @@ Home Assistant Core 运行在手机上的轻量级 Ubuntu 容器中（通过 pro
 ### 安装
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/mayukh4/linux-android/main/setup-homeassistant.sh | bash
+curl -fsSL https://raw.githubusercontent.com/Promes101/KGF--linux-desktop/main/setup-homeassistant.sh | bash
 ```
 
 无人值守：`... | bash -s -- --hacs -y`。运行 `bash setup-homeassistant.sh --help` 查看全部选项。
@@ -442,7 +442,7 @@ echo 'termux-wake-lock && nohup bash ~/start-homeassistant.sh > ~/hass.log 2>&1 
 2026 年 10 月底到 12 月之间的版本有一个 bug：启动脚本模板里的一行注释在写入文件时实际执行了 `termux-x11`，而它永远不会返回。现已修复。按 `Ctrl+C`，然后重新下载并运行脚本即可（已安装的包会被跳过）：
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/mayukh4/linux-android/main/termux-linux-setup.sh | bash
+curl -fsSL https://raw.githubusercontent.com/Promes101/KGF--linux-desktop/main/termux-linux-setup.sh | bash
 ```
 
 **安装似乎卡在某一步**

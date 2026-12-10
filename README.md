@@ -11,13 +11,23 @@
 [![Stars](https://img.shields.io/github/stars/mayukh4/linux-android?style=flat)](https://github.com/mayukh4/linux-android/stargazers)
 [![listed on unshittify.dev](https://unshittify.dev/badge.svg)](https://unshittify.dev/p/linux-android/)
 
-**English** · [中文](README.zh.md)
+**English** · [中文](README.zh.md) · [Português](INSTALAR.md)
 
 [![Watch the video walkthrough](https://github.com/user-attachments/assets/bb2efabe-ffff-4098-ba58-45d1e68a6aaf)](https://youtu.be/tYm2rQpkOcg)
 
 ▶ **[Watch the full build on YouTube](https://youtu.be/tYm2rQpkOcg)**: every step below, on a real phone.
 
 </div>
+
+---
+
+> 🇧🇷 **Português:** o guia completo, passo a passo, está em **[INSTALAR.md](INSTALAR.md)**.
+>
+> Este repositório é uma cópia do projeto original
+> **[mayukh4/linux-android](https://github.com/mayukh4/linux-android)**, mantida por
+> **[Promes101](https://github.com/Promes101)** para uso pessoal. Os comandos de
+> instalação abaixo já apontam para esta cópia. Todo o crédito ao autor original
+> (Mayukh Bagchi), sob licença MIT — veja [LICENSE](LICENSE).
 
 ---
 
@@ -28,7 +38,7 @@
 **2. Open Termux and paste this:**
 
 ```bash
-termux-wake-lock; pkg upgrade -y && curl -fsSL https://raw.githubusercontent.com/mayukh4/linux-android/main/termux-linux-setup.sh | bash
+termux-wake-lock; pkg upgrade -y && curl -fsSL https://raw.githubusercontent.com/Promes101/KGF--linux-desktop/main/termux-linux-setup.sh | bash
 ```
 
 Pick a desktop when asked (press Enter for XFCE4). It takes 10–30 minutes.
@@ -43,7 +53,7 @@ Then open the **Termux-X11** app. That's it.
 
 > **Want a smart home server instead?** Same thing, different script:
 > ```bash
-> termux-wake-lock; pkg upgrade -y && curl -fsSL https://raw.githubusercontent.com/mayukh4/linux-android/main/setup-homeassistant.sh | bash
+> termux-wake-lock; pkg upgrade -y && curl -fsSL https://raw.githubusercontent.com/Promes101/KGF--linux-desktop/main/setup-homeassistant.sh | bash
 > ```
 > Then `bash ~/start-homeassistant.sh` and open `http://<phone-ip>:8123`. [Details below](#home-assistant-smart-home-server).
 
@@ -157,7 +167,7 @@ pkg upgrade -y
 ### 3. Run the script
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/mayukh4/linux-android/main/termux-linux-setup.sh | bash
+curl -fsSL https://raw.githubusercontent.com/Promes101/KGF--linux-desktop/main/termux-linux-setup.sh | bash
 ```
 
 It asks two things: which desktop, and whether you want Wine. Everything else is automatic.
@@ -165,7 +175,7 @@ It asks two things: which desktop, and whether you want Wine. Everything else is
 Prefer to read it before running it? Good habit:
 
 ```bash
-curl -O https://raw.githubusercontent.com/mayukh4/linux-android/main/termux-linux-setup.sh
+curl -O https://raw.githubusercontent.com/Promes101/KGF--linux-desktop/main/termux-linux-setup.sh
 less termux-linux-setup.sh
 bash termux-linux-setup.sh
 ```
@@ -174,7 +184,7 @@ bash termux-linux-setup.sh
 <summary><b>Unattended install (no questions)</b></summary>
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/mayukh4/linux-android/main/termux-linux-setup.sh | bash -s -- --de kde --no-wine -y
+curl -fsSL https://raw.githubusercontent.com/Promes101/KGF--linux-desktop/main/termux-linux-setup.sh | bash -s -- --de kde --no-wine -y
 ```
 
 | Flag | Meaning |
@@ -348,7 +358,7 @@ Turn your old phone into an **always-on smart home hub** for Wi-Fi lights, plugs
 ### Install
 
 ```bash
-termux-wake-lock; pkg upgrade -y && curl -fsSL https://raw.githubusercontent.com/mayukh4/linux-android/main/setup-homeassistant.sh | bash
+termux-wake-lock; pkg upgrade -y && curl -fsSL https://raw.githubusercontent.com/Promes101/KGF--linux-desktop/main/setup-homeassistant.sh | bash
 ```
 
 Unattended: `... | bash -s -- --hacs -y`. Takes **15–45 minutes**; the slow part is compiling HA's Python dependencies.
@@ -469,7 +479,7 @@ Home Assistant Core (the Python/venv method) was [deprecated upstream in 2025](h
 A bug in versions from late October to December 2026: a comment inside the launcher template ran `termux-x11` while the script was writing it, which never returns. Fixed now. Press `Ctrl+C`, then download a fresh copy and re-run it. Everything already installed is skipped:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/mayukh4/linux-android/main/termux-linux-setup.sh | bash
+curl -fsSL https://raw.githubusercontent.com/Promes101/KGF--linux-desktop/main/termux-linux-setup.sh | bash
 ```
 
 **The install looks stuck on some other step**
