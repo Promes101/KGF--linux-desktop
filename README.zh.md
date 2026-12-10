@@ -1,10 +1,10 @@
 # 旧安卓手机再利用
 
-**[English](README.md)**
+[Português](README.md) · [English](README.en.md) · **中文**
 
 [![listed on unshittify.dev](https://unshittify.dev/badge.svg)](https://unshittify.dev/p/linux-android/)
 
-> 本翻译可能落后于英文 README。以 [README.md](README.md) 为准。
+> 本翻译可能落后于英文 README。以 [README.en.md](README.en.md) 为准。
 
 将任意旧安卓手机变成 **Linux 桌面**或**智能家居服务器** — 无需电脑、无需 Root、无需云服务，只需 [Termux](https://termux.dev)。
 
